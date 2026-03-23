@@ -1,0 +1,4 @@
+bool check _bal (int bal, int price)
+       { if (bal>=price) 
+        return  true; 
+         else return false;}
